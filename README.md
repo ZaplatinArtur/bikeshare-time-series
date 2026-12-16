@@ -40,4 +40,3 @@ python -m jupyter lab
 - Hadi Fanaee-T. Bike Sharing Dataset (2013), UCI: https://doi.org/10.24432/C5W894, CC BY 4.0.
 - Структурный ориентир: https://gitverse.ru/be1pheg0r/ts-project (разделение этапов и общих функций, единая тема графиков). Чужой код не копировался.
 - National Weather Service: https://www.weather.gov/lwx/events_20121030_sandy.
-
